@@ -21,6 +21,38 @@ Email DOT asking them to provide their latest data for their capital projects on
 ### EDC Capital Projects
 Email EDC asking them to provide their latest data for their capital projects.  They will send over one shapefile. Load the file into data library. Data from this file get appended onto the existing data.
 
+### Other inputs
+Other input datasets that need to be updated, that are not delivered via email include:
+
+# Spatial boundaries
+Come from Geosupport update
+* dcp_stateassemblydistricts
+* dcp_ct2020
+* dcp_congressionaldistricts
+* dcp_cdboundaries
+* dcp_statesenatedistricts
+* dcp_municipalcourtdistricts
+* dcp_school_districts
+* dcp_trafficanalysiszones
+* dcp_councildistricts
+* nypd_policeprecincts
+* fdny_firecompanies
+
+# Building and lot-level info
+* dcp_mappluto
+* dcp_facilities
+* doitt_buildingfootprints
+
+# Projects
+* cpdb_capital_spending
+* dot_projects_intersections
+* dot_projects_streets
+* dpr_capitalprojects
+* dpr_parksproperties
+* dcp_cpdb_agencyverified (does not get updated)
+
+See [01_dataloading.sh](https://github.com/NYCPlanning/db-cpdb/blob/main/bash/01_dataloading.sh) and [db-data-library](https://github.com/NYCPlanning/db-data-library) for more details.
+
 ## Building CPDB
 
 ### Data loading
