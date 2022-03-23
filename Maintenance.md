@@ -24,7 +24,7 @@ Email EDC asking them to provide their latest data for their capital projects.  
 ### Other inputs
 Other input datasets that need to be updated, that are not delivered via email include:
 
-# Spatial boundaries
+#### Spatial boundaries
 Come from Geosupport update
 * dcp_stateassemblydistricts
 * dcp_ct2020
@@ -38,12 +38,12 @@ Come from Geosupport update
 * nypd_policeprecincts
 * fdny_firecompanies
 
-# Building and lot-level info
+#### Building and lot-level info
 * dcp_mappluto
 * dcp_facilities
 * doitt_buildingfootprints
 
-# Projects
+#### Projects
 * cpdb_capital_spending
 * dot_projects_intersections
 * dot_projects_streets
