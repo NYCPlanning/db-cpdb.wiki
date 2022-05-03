@@ -3,13 +3,17 @@
 ### Capital Commitment Plan
 1. When OMB releases the latest Capital Commitment Plan email FISA requesting that they upload the latest Capital Commitment Plan data from FISA onto their FTP
 2. On a computer connected to DCP's intranet use the program WinSCP to connect to FISA's FTP using the credentials
+* See internal document under CPDB for credentials and follow set up
 3. Download the file named 'AICP_OREQ_CAPPLN_PJCP.asc'
-4. Open Excel. Using 'Import data from text' function, import the .asc file with the following parameters
+4. Open Excel. Using 'Import data from text' (typically under the data tab) function, import the .asc file with the following parameters
+* Newer versions of excel have slightly different steps (
 * Delimited
 * The data does not have headers
 * Delimiters: Other '|'
-* Column data format: General
+* Column data format: General / newer versions of excel use Data Type Detection 
+* Newer versions of excel than prompt you to Load the data into excel
 * Save the file as 'AICP_OREQ_CAPPLN_PJCP.csv'
+* Send the csv via email and cc DE
 5. Upload AICP_OREQ_CAPPLN_PJCP.csv to data library
 
 ### DDC Capital Projects
