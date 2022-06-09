@@ -122,7 +122,8 @@ A series of spatial joins are run generating the 'cpdb_adminbounds' table.
 Exports two shapefiles and five csvs
 
 ## Loading data onto **Carto**
-When you're ready to update the data driving the Capital Projects Explorer load the following tables into the Carto production server:
+When you're ready to update the data driving the Capital Projects Explorer load the following tables into the Carto production server (download via DigitalOcean):
+
 1) cpdb_projects
 2) cpdb_commitments
 3) cpdb_budgets
@@ -131,7 +132,8 @@ When you're ready to update the data driving the Capital Projects Explorer load 
 6) cpdb_projects_combined
 7) cpdb_adminbounds
 
-Next copy the script from *db-capitalprojects/capitalprojects_build/sql/cpdb_projects_combined.sql* and run the script directly in carto.  Save the output of the script as a new table named  *cpdb_projects_combined* (overwriting the existing table).  Add the prefix to each table indicating what version this set of data are.
+Once the latest cpdb output is uploaded to Carto, rename the files with the suffix corresponding to the release cycle (i.e. _22executive).
+Next copy the script from *db-cpdb/sql/cpdb_projects_combined.sql* and run the script directly in carto (best practice is to run this via  cpdb_projects - making sure to update the table names with the appropriate suffix for this release).  Save the output of the script as a new table named  *cpdb_projects_combined* (overwriting the existing table). Additional steps will be needed to grant appropriate accounts with the proper read/write access to these files (speak with @amandadoyle or @mbh329 for clarification).
 
 Inform digital services of updated data so that they can update the data within the Capital Projects Explorer.
 
