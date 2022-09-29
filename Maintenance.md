@@ -9,7 +9,7 @@
 * Newer versions of excel have slightly different steps (
 * Delimited
 * The data does not have headers
-* Delimiters: Other '|'
+* Delimiters: Custom/Other '|'
 * Column data format: General / newer versions of excel use Data Type Detection 
 * Newer versions of excel will prompt you to `Load` the data into excel, `Load` it in and you should see it in excel with numbered columns
 * Save the file as 'AICP_OREQ_CAPPLN_PJCP.csv'
