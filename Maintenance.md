@@ -127,8 +127,8 @@ When you're ready to update the data driving the Capital Projects Explorer load 
 1) cpdb_projects
 2) cpdb_commitments
 3) cpdb_budgets
-4) cpdb_dcpattributes_pts
-5) cpdb_dcpattributes_poly
+4) cpdb_dcpattributes_pts (the .shp.zip extension file)
+5) cpdb_dcpattributes_poly (the .shp.zip extension file) 
 6) cpdb_projects_combined
 7) cpdb_adminbounds
 
