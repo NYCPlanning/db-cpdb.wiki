@@ -114,23 +114,3 @@ Right now, this tool can only be used to create point or polygon geometries for 
 3) id_bin_map
 If the project is taking place within a single building and you know the bin of the building, then add the FMS ID (maprojid) and the associated bin to capitalprojects_build/attributes/id_bin_map.csv
 
-## Release schedule
-
-The Capital Projects Database is updated each time a new Capital Commitment Plan is release by OMB.  OMB releases a new Capital Commitment Plan 3x per year each January (Preliminary), April (Executive), and September (Adopted).
-
-The publication of the Capital Commitment Plan triggers all of the processes outlined above.  
-
-To know that version is published on Carto or other locations the naming convention of a published table from CPDB is as follows: 
-cpdb_tablename_FYbudgetversion
-(e.g. cpdb_projects_18adoptedv1)
-
-If new geometries are added or other changes are made to the dcp_agttributes table absent of changing the foundational data, which comes from the Capital Commitment Plan, then the version of the table will be updated (e.g. cpdb_dcpattributes_pts_18adoptedv2) to reflect that DCP has improved the data published.
-
-## Business owners
-
-The Capital Planning team at the NYC Department of City Planning is the business owner of the Capital Projects Database (CPDB).
-
-As the business owners they are responsible for:
-* Participating in the QA / QC process by reviewing the standard analyses and confirming the reports look as expected
-* Determining what subset of projects w/o geometries should be manually reviewed to see if any projects are 'mappable.' Out of this subset any 'mappable' projects will have geometries created for them.
-* Leading decisions related to business requirements, which may in turn result in a change to or expansions of CPDB
