@@ -71,7 +71,7 @@ When you're ready to update the data driving the Capital Projects Explorer load 
 7) cpdb_adminbounds
 
 Once the latest cpdb output is uploaded to Carto, rename the files with the suffix corresponding to the release cycle (i.e. _22executive).
-Next copy the script from *db-cpdb/sql/cpdb_projects_combined.sql* and run the script directly in carto (best practice is to run this via  cpdb_projects - making sure to update the table names with the appropriate suffix for this release).  Save the output of the script as a new table named  *cpdb_projects_combined* (overwriting the existing table). Additional steps will be needed to grant appropriate accounts with the proper read/write access to these files (speak with @amandadoyle or @mbh329 for clarification).
+Next copy the script from *db-cpdb/sql/cpdb_projects_combined.sql* and run the script directly in carto (best practice is to run this via  cpdb_projects - making sure to update the table names with the appropriate suffix for this release).  Save the output of the script as a new table named  *cpdb_projects_combined* (overwriting the existing table) - to save the script press the 3 dots on the upper left hand corner and press **create dataset from query**. Additional steps will be needed to grant appropriate accounts with the proper read/write access to these files (speak with @amandadoyle or @mbh329 for clarification). 
 
 Inform digital services of updated data so that they can update the data within the Capital Projects Explorer.
 
