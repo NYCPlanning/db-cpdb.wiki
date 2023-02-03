@@ -1,20 +1,18 @@
-See [01_dataloading.sh](https://github.com/NYCPlanning/db-cpdb/blob/main/bash/01_dataloading.sh) and [db-data-library](https://github.com/NYCPlanning/db-data-library) for more details.
+See the [`01_dataloading.sh` script](https://github.com/NYCPlanning/db-cpdb/blob/main/bash/01_dataloading.sh) and the [`db-data-library` repo](https://github.com/NYCPlanning/db-data-library) for more details.
 
 ### Capital Commitment Plan
-1. When OMB releases the latest Capital Commitment Plan email FISA requesting that they upload the latest Capital Commitment Plan data from FISA onto their FTP
-2. On a computer connected to DCP's intranet use the program WinSCP to connect to FISA's FTP using the credentials
-* See internal document under CPDB for credentials and follow set up
-3. Download the file named 'AICP_OREQ_CAPPLN_PJCP.asc'
-4. Open Excel. Using 'Import data from text' (typically under the data tab) function, import the .asc file with the following parameters
-* Newer versions of excel have slightly different steps (
-* Delimited
-* The data does not have headers
-* Delimiters: Custom/Other '|'
-* Column data format: General / newer versions of excel use Data Type Detection 
-* Newer versions of excel will prompt you to `Load` the data into excel, `Load` it in and you should see it in excel with numbered columns
-* Save the file as 'AICP_OREQ_CAPPLN_PJCP.csv'
-* Send the csv via email and cc DE
-5. Upload AICP_OREQ_CAPPLN_PJCP.csv to data library
+1. When OMB releases the latest Capital Commitment Plan, email FISA requesting that they upload the latest Capital Commitment Plan data from FISA to their FTP server
+2. On a computer connected to DCP's intranet, use the program WinSCP to connect to FISA's FTP server (see Data Engineering team for setup and credentials)
+3. Download the file named `AICP_OREQ_CAPPLN_PJCP.asc`
+4. Convert the file to a `.csv` using Excel
+* Using 'Import data from text' (typically under the data tab) function, import the `.asc` file with the following parameters:
+   * The data does not have headers
+   * Delimiters: Custom/Other `|`
+   * Column data format: General / newer versions of excel use Data Type Detection 
+* Newer versions of excel may have slightly different steps or prompt you to `Load` the data into excel. `Load` it in and you should see it in excel with numbered columns
+5. Save the file as `AICP_OREQ_CAPPLN_PJCP.csv`
+6. Send the `.csv` via email and cc Data Engineering staff
+5. Archive `AICP_OREQ_CAPPLN_PJCP.csv` using the [data library](https://github.com/NYCPlanning/db-data-library) process
 
 ### DDC Capital Projects
 Email DDC asking them to provide the latest spatial data for their capital projects.  They will send two shapefiles: 1. containing point level data, 2. containing line shapefile.  Load the 2 files into data library.
@@ -24,6 +22,7 @@ Email DOT asking them to provide their latest data for their capital projects on
 
 ### EDC Capital Projects
 Email EDC asking them to provide their latest data for their capital projects.  They will send over one shapefile. Load the file into data library. Data from this file get appended onto the existing data.
+> NOTE: The data library template for this dataset expects a `.zip` with 3 files in it (`.shp`, `.shx`, `.dbf`). The process of unzipping, renaming, deleting, and zipping these files sometimes corrupts them and causes a `path not found` error.
 
 ### Other inputs
 Other input datasets that need to be updated, that are not delivered via email include:
